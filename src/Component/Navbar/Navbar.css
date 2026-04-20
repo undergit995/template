@@ -1,0 +1,141 @@
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  position: sticky;
+  top: 0px;
+  right: 0px;
+  background-color: #fff;
+  width: 100%;
+}
+.container h1 {
+  color: #667eea;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.container h1 span {
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #3d4755;
+  font-size: 18px;
+  border: 1px solid rgb(236, 228, 228);
+  border-radius: 19px;
+  padding: 8px;
+}
+
+.btn {
+  color: #000000;
+  border: none;
+  background: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: none;
+  font-size: 16px;
+  transition: all 0.3s ease 1s;
+}
+h1 {
+  color: #667eea;
+  font-size: 24px;
+  margin: 0;
+}
+
+.close {
+  display: none;
+}
+
+ul {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  color: #3d4755;
+  list-style-type: none;
+  padding: 0;
+  :hover {
+    color: #667eea;
+    cursor: pointer;
+  }
+}
+.cart.s{
+    display: none;
+  }
+ul a {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: #3d4755;
+  font-size: large;
+}
+ol {
+  display: none;
+}
+
+@media screen and (max-width: 750px) {
+  .container {
+    display: flex;
+    justify-content: space-between;
+  }
+  .btn {
+    display: block;
+    transition: all 0.3s ease 1s;
+  }
+  .menu {
+    display: flex;
+    width: 100%;
+    height: auto;
+    gap: 20px;
+    list-style-type: none;
+    transition: all 0.3s ease ;
+    background: #fff;
+    position: fixed;
+    display: grid;
+    justify-content: center;
+    padding: 8px;
+  }
+  ul {
+    display: none;
+  }
+  ol {
+    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    color: #3d4755;
+    list-style-type: none;
+    padding: 0;
+  }
+  ol a {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color: #3d4755;
+    font-size: large;
+  }
+  .close {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+  }
+  .cart.s{
+    display: block;
+  }
+}

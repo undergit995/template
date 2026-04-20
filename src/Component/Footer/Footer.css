@@ -1,0 +1,27 @@
+.sec1{
+    background: #1A202C;
+    padding: 60px 30px 10px 30px;
+};
+
+
+.footer{
+    display: flex;
+    
+    justify-items: center;
+}
+
+.footer1 {
+    color:aliceblue;
+}
+.footer2 span{
+    color: #8690a3;
+    display:grid;
+    gap: 3em;
+}
+.footer2 span:hover{
+    color: aliceblue;
+    cursor: pointer;
+}
+.footer4{
+    padding:43px 1px 1px 1px
+}
