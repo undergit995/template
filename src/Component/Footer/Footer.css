@@ -24,3 +24,8 @@
 .footer4{
     padding:43px 1px 1px 1px
 }
+
+.sp1 :hover{
+    cursor: pointer;
+    color: #c5cddb;
+}

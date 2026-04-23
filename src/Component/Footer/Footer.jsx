@@ -10,9 +10,9 @@ return (
                 <h3 className='footer1'>LOGO</h3>
                 <p className='footer1' style={{lineBreak:'0.5em'}}>Making student life a little less chaotic, one deal at a time.</p>
                 <span style={{display:'flex',gap:'4px',fontSize:'1.5em'}}>
-                <span style={{color:'#8690a3'}}><FaInstagram/></span>
-                <span style={{color:'#8690a3'}}><FaTiktok/></span>
-                <span style={{color:'#8690a3'}}><FaDiscord/></span>
+                <span className='sp1' style={{color:'#8690a3'}}><FaInstagram/></span>
+                <span className='sp1' style={{color:'#8690a3'}}><FaTiktok/></span>
+                <span className='sp1' style={{color:'#8690a3'}}><FaDiscord/></span>
                 </span>
             </div>
             <div >                
