@@ -10,6 +10,7 @@ import {
   FaHeadset,
   FaArrowRight,
   FaTelegram,
+  FaHeart,
 } from "react-icons/fa";
 
 export default function Hero() {
@@ -73,6 +74,7 @@ export default function Hero() {
         <div className="cards">
           {obj.map((i, index) => (
             <div className="card" key={index}>
+              <span className="span1"><FaHeart/></span>
               <div className="card-img" style={{}}>
                 <img
                   src={`${i.src}`}
@@ -81,7 +83,6 @@ export default function Hero() {
                 />
               </div>
               <div style={{padding:'20px'}}>
-
               <h3 style={{color:'black'}}>{i.name}</h3>
               <span style={{ color: "gold" }}>
                 {<FaStar />}
@@ -121,7 +122,7 @@ export default function Hero() {
           ))}
         </div>
         <p style={{ textAlign: "center", marginTop: "20px" }}>
-          View All Products <FaArrowRight />
+          View All Products <FaArrowRight style={{fontSize:'14px'}}/>
         </p>
       </div>
       <div className="hero3" id="About">
@@ -149,7 +150,6 @@ export default function Hero() {
               <FaPercent />
             </span>
             Student discounts up to 20% off
-
           </p>
           <p>
             <span>
@@ -163,7 +163,7 @@ export default function Hero() {
             src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
             alt="hero"
             style={{ width: "100%" }}
-          />
+          />;
         </div>
       </div>
       <div className="hero4">

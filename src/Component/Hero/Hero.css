@@ -113,7 +113,19 @@
     width: 300x;overflow: hidden;
     border-radius: 20px;
     box-shadow: 1px 1em  1em rgb(237, 233, 233);
-    
+    .span1{
+        display: hidden;
+        position: absolute;
+        top: 0;
+        right: 0;
+        margin: 9px;
+    }
+    :hover{
+        .span1{
+        display: block;
+
+        }
+    }
 }
 .hero2 .card div{
     display: grid;
@@ -125,7 +137,6 @@
 
     
 }
-
 
 .hero2 p{
     color: #818b9c;
