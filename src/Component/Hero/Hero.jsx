@@ -74,7 +74,7 @@ export default function Hero() {
         <div className="cards">
           {obj.map((i, index) => (
             <div className="card" key={index}>
-              <span className="span1"><FaHeart/></span>
+              <span className="span1"><FaHeart color="black"/></span>
               <div className="card-img" style={{}}>
                 <img
                   src={`${i.src}`}
